@@ -17,9 +17,9 @@ A curated list of articles and tutorials to start with and understand generative
 
 ## Introduction to Generative AI ##
 * [Introduction to Generative AI: What It Is & Main Applications](https://todatabeyond.com/blog/introduction-to-generative-ai-what-it-is-and-main-applications)
-* [Generative AI Learning Roadmap: From Absolute Beginner to Practioner [Part 1]](https://open.substack.com/pub/youssefh/p/generative-ai-learning-roadmap-from?r=1sqbmi&utm_campaign=post&utm_medium=web)
-* [Generative AI Learning Roadmap: From Absolute Beginner to Practioner [Part 2]](https://open.substack.com/pub/youssefh/p/generative-ai-learning-roadmap-from-56d?r=1sqbmi&utm_campaign=post&utm_medium=web)
-* [Generative AI Learning Roadmap: From Absolute Beginner to Practioner [Part 3]](https://open.substack.com/pub/youssefh/p/generative-ai-learning-roadmap-from-351?r=1sqbmi&utm_campaign=post&utm_medium=web)
+* [Generative AI Learning Roadmap: From Absolute Beginner to Practioner [Part 1]](https://todatabeyond.com/blog/generative-ai-learning-roadmap-part-1)
+* [Generative AI Learning Roadmap: From Absolute Beginner to Practioner [Part 2]](https://todatabeyond.com/blog/generative-ai-learning-roadmap-part-2)
+* [Generative AI Learning Roadmap: From Absolute Beginner to Practioner [Part 3]](https://todatabeyond.com/blog/generative-ai-learning-roadmap-part-3)
 
 ## Generative Language Models & Applications ##
 * [What Are Large Language Models?](https://todatabeyond.com/blog/what-are-large-language-models)
@@ -30,23 +30,23 @@ A curated list of articles and tutorials to start with and understand generative
 ## Hands-On LangChain for LLM Applications Developments ## 
 
 ### LangChain Basics ###
-* Hands-On LangChain for LLM Applications Development: Prompt Templates | [Article](https://open.substack.com/pub/youssefh/p/hands-on-langchain-for-llm-applications-5d9?r=1sqbmi&utm_campaign=post&utm_medium=web) | [Code]()
-* Hands-On LangChain for LLM Applications Development: Output Parsing | [Article](https://open.substack.com/pub/youssefh/p/hands-on-langchain-for-llm-applications-6dc?r=1sqbmi&utm_campaign=post&utm_medium=web) | [Code]()
-* Hands-On LangChain for LLMs App: ChatBots Memory| [Article](https://open.substack.com/pub/youssefh/p/hands-on-langchain-for-llms-app-chatbots?r=1sqbmi&utm_campaign=post&utm_medium=web) | [Code]()
-* Hands-On LangChain for LLMs App Development: Chains | [Article](https://open.substack.com/pub/youssefh/p/understanding-langchain-chains-for?r=1sqbmi&utm_campaign=post&utm_medium=web) | [Code]()
+* Hands-On LangChain for LLM Applications Development: Prompt Templates | [Article](https://todatabeyond.com/blog/hands-on-langchain-for-llm-applications-development-prompt-templates) | [Code]()
+* Hands-On LangChain for LLM Applications Development: Output Parsing | [Article](https://todatabeyond.com/blog/hands-on-langchain-for-llm-applications-development-output-parsing) | [Code]()
+* Hands-On LangChain for LLMs App: ChatBots Memory| [Article](https://todatabeyond.com/blog/hands-on-langchain-for-llms-app-chatbots-memory) | [Code]()
+* Hands-On LangChain for LLMs App Development: Chains | [Article](https://todatabeyond.com/blog/understanding-langchain-chains-for-large-language-model-application-development) | [Code]()
 
 ### Retrieval Augmented Generation (RAG) with LangChain ###
 
-* [Hands-On LangChain for LLM Applications Development: Documents Loading](https://open.substack.com/pub/youssefh/p/hands-on-langchain-for-llm-applications?r=1sqbmi&utm_campaign=post&utm_medium=web)
-* [Hands-On LangChain for LLM Applications Development: Documents Splitting [Part 1] ](https://open.substack.com/pub/youssefh/p/hands-on-langchain-for-llm-applications-2d6?r=1sqbmi&utm_campaign=post&utm_medium=web)
-* [Hands-On LangChain for LLM Applications Development: Documents Splitting [Part 2] ](https://open.substack.com/pub/youssefh/p/hands-on-langchain-for-llm-applications-96e?r=1sqbmi&utm_campaign=post&utm_medium=web)
-* [Hands-On LangChain for LLM Applications Development: Vector Database & Text Embeddings](https://open.substack.com/pub/youssefh/p/hands-on-langchain-for-llm-applications-943?r=1sqbmi&utm_campaign=post&utm_medium=web)
-* [Hands-On LangChain for LLM Applications Development: Information Reterival](https://open.substack.com/pub/youssefh/p/hands-on-langchain-for-llm-applications-5fe?r=1sqbmi&utm_campaign=post&utm_medium=web)
+* [Hands-On LangChain for LLM Applications Development: Documents Loading](https://todatabeyond.com/blog/hands-on-langchain-for-llm-applications-development-documents-loading)
+* [Hands-On LangChain for LLM Applications Development: Documents Splitting [Part 1] ](https://todatabeyond.com/blog/hands-on-langchain-for-llm-applications-development-documents-splitting-part-1)
+* [Hands-On LangChain for LLM Applications Development: Documents Splitting [Part 2] ](https://todatabeyond.com/blog/hands-on-langchain-for-llm-applications-development-documents-splitting-part-2)
+* [Hands-On LangChain for LLM Applications Development: Vector Database & Text Embeddings](https://todatabeyond.com/blog/hands-on-langchain-for-llm-applications-development-vector-database-text-embeddings)
+* [Hands-On LangChain for LLM Applications Development: Information Reterival](https://todatabeyond.com/blog/hands-on-langchain-for-llm-applications-development-information-retrieval)
 
 ## Prompt Engineering for Instruction-Tuned LLM ###
-* [Prompt Engineering Best Practices for Instruction-Tuned LLM [Part 1]](https://open.substack.com/pub/youssefh/p/prompt-engineering-best-practices?r=1sqbmi&utm_campaign=post&utm_medium=web)
-* [Prompt Engineering Best Practices for Instruction-Tuned LLM [Part 2]](https://open.substack.com/pub/youssefh/p/prompt-engineering-best-practices-36e?r=1sqbmi&utm_campaign=post&utm_medium=web)
-* [Prompt Engineering for Instruction-Tuned LLM: Iterative Prompt Development](https://open.substack.com/pub/youssefh/p/prompt-engineering-for-instruction?r=1sqbmi&utm_campaign=post&utm_medium=web)
+* [Prompt Engineering Best Practices for Instruction-Tuned LLM [Part 1]](https://todatabeyond.com/blog/prompt-engineering-best-practices-for-instruction-tuned-llm-part-1)
+* [Prompt Engineering Best Practices for Instruction-Tuned LLM [Part 2]](https://todatabeyond.com/blog/prompt-engineering-best-practices-for-instruction-tuned-llm-part-2)
+* [Prompt Engineering for Instruction-Tuned LLM: Iterative Prompt Development](https://todatabeyond.com/blog/prompt-engineering-best-practices-iterative-prompt-development)
 
 ### Projects  ###  
 * [Automating YouTube Script Writing with LangChain and Streamlit: A Step-by-Step Guide](https://levelup.gitconnected.com/automating-youtube-script-writing-with-langchain-and-streamlit-a-step-by-step-guide-9786ebaec6be?sk=f7f93f7cfbd3e59b8b079f444c2fd483)
@@ -93,8 +93,8 @@ A curated list of articles and tutorials to start with and understand generative
 * [A Gentle Introduction to Generative Adversarial Networks (GANs)](https://todatabeyond.com/blog/a-gentle-introduction-to-generative-adversarial-networks-gans)
 * [You Probably Know GANs, But Do You Know How To Train It?](https://todatabeyond.com/blog/you-probably-know-gans-but-do-you-know-how-to-train-it)
 * [How Can We Evaluate the Generated Images By GANs?](https://todatabeyond.com/blog/how-on-earth-can-we-evaluate-the-generated-images-by-gans)
-* [Overview of Important GANs Models & Applications](https://open.substack.com/pub/youssefh/p/overview-of-important-gans-models?r=1sqbmi&utm_campaign=post&utm_medium=web)
-* [Building & Training GAN Model From Scratch In Python](https://open.substack.com/pub/youssefh/p/building-and-training-gan-model-from?r=1sqbmi&utm_campaign=post&utm_medium=web)
+* [Overview of Important GANs Models & Applications](https://todatabeyond.com/blog/overview-of-important-gan-models-and-applications)
+* [Building & Training GAN Model From Scratch In Python](https://todatabeyond.com/blog/building-and-training-gan-model-from-scratch-in-python)
 * [Building GANs Application and Deploying it on Streamlit & Heroku](https://open.substack.com/pub/youssefh/p/building-gans-application-and-deploying?r=1sqbmi&utm_campaign=post&utm_medium=web)
 
 ### Diffusion Models ###
