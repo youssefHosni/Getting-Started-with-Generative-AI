@@ -1,6 +1,8 @@
 # Getting-Started-with-Generative-AI
 A curated list of articles and tutorials to start with and understand generative AI
 
+> **More at [To Data & Beyond](https://todatabeyond.com)**: [articles](https://todatabeyond.com/blog), [books](https://todatabeyond.com/books) and [courses](https://todatabeyond.com/courses) on AI, LLMs and data science from the author of this repository. For a structured path, see the book [LLM Roadmap: From Absolute Beginner to Advanced](https://todatabeyond.com/books/llm-roadmap-beginner-to-advanced).
+
 [![GitHub license](https://img.shields.io/github/license/youssefHosni/Getting-Started-with-Generative-AI.svg)](https://github.com/youssefHosni/Getting-Started-with-Generative-AI/blob/master/LICENSE)
 [![GitHub contributors](https://img.shields.io/github/contributors/youssefHosni/Getting-Started-with-Generative-AI.svg)](https://GitHub.com/youssefHosni/Getting-Started-with-Generative-AI/graphs/contributors/)
 [![GitHub issues](https://img.shields.io/github/issues/youssefHosni/Getting-Started-with-Generative-AI.svg)](https://GitHub.com/youssefHosni/Getting-Started-with-Generative-AI/issues/)
